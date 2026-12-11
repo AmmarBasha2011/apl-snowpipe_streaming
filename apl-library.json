@@ -1,0 +1,20 @@
+{
+  "name": "snowpipe_streaming",
+  "package": "snowpipe-streaming",
+  "version": "1.0.0",
+  "title": "مكتبة snowpipe_streaming للغة APL",
+  "description": "مكتبة snowflake للغة APL. كلمات عربية للغة APL تلف حزمة snowflake.",
+  "entry": "snowpipe_streaming_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "snowpipe-streaming"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "snowpipe_streaming"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-snowpipe_streaming"
+}
