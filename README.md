@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة snowpipe_streaming للغة APL
 
 مكتبة snowflake للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `snowflake`.
